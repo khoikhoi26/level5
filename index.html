@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    img{
+        width: 100%;
+        border-radius: 10%;
+    }
+    header{
+        background-color: bisque;
+    }
+    header div{
+        display: flex;
+        justify-content: space-between;
+        font-size: 25px;
+        align-items: center;       
+        margin: 0px 30px; 
+    }
+    header div nav a{
+        margin-left: 30px;        
+    }
+    header div p{
+        font-size: 30px;
+        font-weight: 700; /*do dam chu*/
+    }
+
+    .about{
+        background-color: bisque;
+    }
+    .about-div, .banner-div, .why-content{
+        display: flex;
+        margin: 0px 30px;
+        align-items: center; 
+        font-size: 20px; 
+    }
+
+    .about-div-content{
+        width: 60%;
+    }
+
+    .about-div-image,.banner-div-image {
+        width: 30%;
+        text-align: center;
+    }
+
+    .about-div-image img{
+        width: 50%;
+    }
+    
+    .banner, .why{
+        background-color: antiquewhite;
+    }
+   
+    .banner-div-content{
+        width: 60%;
+    }
+    .banner-div-content button{
+        color: aliceblue;
+        background-color: chocolate;
+        padding: 15px 40px;
+        border: none;
+        border-radius: 10px;
+    }
+
+    .banner-div-image img{
+        width: 100%;
+    }
+
+    .why-card{
+        display: flex;
+        gap: 15px;
+        align-items: center;    
+    }
+    .why-card h5{
+        font-size: 25px;
+    }
+    .why-content-card{
+        border: 1px solid rgb(80, 80, 80);
+        padding: 20px;
+        background-color: rgb(251, 245, 236);
+    }
+    .why-content{
+        gap: 20px;
+    }
+    .why h1{
+        text-align:center;
+        margin-top: 0px;
+        padding-top: 35px;
+    }
+    .why-card img{
+        border-radius: 50%;
+    }
+
+</style>
+<body>
+   <header>
+    <div>
+        <p>Sunny Coffee</p>
+        <nav>
+            <a href="">Home</a>
+            <a href="">Menu</a>
+            <a href="">About</a>
+            <a href="">Galary</a>
+            <a href="">Contact</a>
+        </nav>
+    </div>       
+   </header> 
+
+   <section class="banner">
+        <div class="banner-div">
+            <div class="banner-div-content">
+                <h1>welcome to Sunny Coffee</h1>
+                <h4>Lorem ipsum dolor sit, amet consectetur adipisicing elit.</h4>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.  dignissimos, nihil voluptatem mollitia tenetur libero vero.</p>
+                <button>Explore Our Menu</button>
+            </div>
+            <div class="banner-div-image">
+                <img src="images/coffee.jpg" alt="coffee">
+            </div>
+        </div>      
+   </section>
+
+   <section class="about">
+        <div class="about-div">
+            <div class="about-div-content">
+                <h1>About us</h1>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.  dignissimos, nihil voluptatem mollitia tenetur libero vero.
+                    Lorem, ipsum dolor sit amet consectetur adipisicing elit. Nemo fugiat reiciendis placeat suscipit blanditiis natus corrupti quisquam optio dolorem facere iste, fugit excepturi odio fuga earum neque distinctio illo sed.
+                </p>
+            </div>
+            <div class="about-div-image">
+                <img src="images/coffee-lvl5.png" alt="coffee">
+            </div>
+        </div>      
+   </section>
+
+   <section class="why">
+        <h1>Why Choose Us</h1>
+        <div class="why-content">
+            <div class="why-content-card">
+                <div class="why-card">
+                    <div><img src="images/coffee.jpg" alt=""></div>
+                    <div>
+                        <h5>Quality coffee</h5>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="why-content-card">
+                <div class="why-card">
+                    <div><img src="images/coffee.jpg" alt=""></div>
+                    <div>
+                        <h5>Quality coffee</h5>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="why-content-card">
+                <div class="why-card">
+                    <div><img src="images/coffee.jpg" alt=""></div>
+                    <div>
+                        <h5>Quality coffee</h5>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+   </section>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
